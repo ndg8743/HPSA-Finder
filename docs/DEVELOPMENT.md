@@ -60,7 +60,7 @@ Workflows live in `.github/workflows/`.
 |---|---|---|
 | `ci.yml` | Every push to `main` and every pull request | Lints with ruff. Runs the tests on Python 3.10 to 3.13 on Linux, and 3.12 on Windows and macOS, failing under 85% coverage. Builds the wheel and sdist, installs the wheel, and runs the CLI end to end. Uploads the built packages and the coverage report as artifacts |
 | `hrsa-check.yml` | Mondays at 09:17 UTC, or on demand | Runs the `network` tests and a search for each discipline against the live HRSA files, so a renamed column or moved file shows up as a failed run |
-| `release.yml` | A pushed tag starting with `v` | Checks that the tag matches the package version and that `CHANGELOG.md` has a section for it, lints, tests, builds, and publishes a GitHub Release with the wheel and sdist attached. The changelog section becomes the release notes |
+| `release.yml` | **Run workflow** on `main`, or a pushed tag starting with `v` | Checks the version, that it hasn't been released already, and that `CHANGELOG.md` has a section for it. Then it lints, tests, builds, and publishes a GitHub Release with the wheel and sdist attached. The changelog section becomes the release notes |
 
 Dependabot (`.github/dependabot.yml`) opens monthly pull requests for GitHub Actions and Python dependency updates.
 
@@ -68,14 +68,18 @@ Dependabot (`.github/dependabot.yml`) opens monthly pull requests for GitHub Act
 
 1. Update `__version__` in `src/hpsa_finder/__init__.py`.
 2. Add a section to `CHANGELOG.md` headed `## [1.1.0] - YYYY-MM-DD`. It becomes the release notes.
-3. Commit, then tag and push:
+3. Commit and push to `main`.
+4. Start the release in either of two ways:
 
-   ```bash
-   git tag v1.1.0
-   git push origin main v1.1.0
-   ```
+   - On GitHub, open **Actions**, choose **Release**, and click **Run workflow** on `main`. The workflow creates the tag `v1.1.0` for you.
+   - Or push the tag yourself:
 
-The release workflow does the rest. If the tag and `__version__` disagree, or the changelog has no section for the version, it stops before publishing.
+     ```bash
+     git tag v1.1.0
+     git push origin v1.1.0
+     ```
+
+The release workflow does the rest. It stops before publishing if a pushed tag and `__version__` disagree, if the changelog has no section for the version, or if that version has already been released.
 
 To install a released version elsewhere, download the wheel from the release page and `pip install` it, or install straight from the tag:
 

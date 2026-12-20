@@ -14,4 +14,4 @@ All notable changes to this project are documented here. The format follows [Kee
 - `hpsa-finder report`: a ranked PDF of clinic sites and user-supplied job openings, with configurable weights.
 - `hpsa-finder cache`: inspect and clear downloaded HRSA files.
 - TOML config file support.
-- Test suite, CI on Linux, macOS and Windows, a weekly live-data check, and tag-driven releases.
+- Test suite, CI on Linux, macOS and Windows, a weekly live-data check, and a release workflow that publishes the built packages.
