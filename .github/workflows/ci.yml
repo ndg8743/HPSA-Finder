@@ -46,7 +46,7 @@ jobs:
           cache-dependency-path: pyproject.toml
       - run: pip install -e ".[dev]"
       - run: pytest --cov=hpsa_finder --cov-report=term-missing --cov-report=xml --cov-fail-under=85
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.12'
         with:
           name: coverage
@@ -67,7 +67,7 @@ jobs:
           pip install dist/*.whl
           hpsa-finder --version
           hpsa-finder search 60601 --hpsa-csv tests/data/hpsa_sample.csv --sites-csv tests/data/sites_sample.csv --format all -o smoke
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
