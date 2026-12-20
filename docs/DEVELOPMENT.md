@@ -3,8 +3,8 @@
 ## Setup
 
 ```bash
-git clone https://github.com/ndg8743/hpsa-finder.git
-cd hpsa-finder
+git clone https://github.com/ndg8743/HPSA-Finder.git
+cd HPSA-Finder
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 ```
@@ -80,7 +80,7 @@ The release workflow does the rest. If the tag and `__version__` disagree, it st
 To install a released version elsewhere, download the wheel from the release page and `pip install` it, or install straight from the tag:
 
 ```bash
-pip install "git+https://github.com/ndg8743/hpsa-finder.git@v1.1.0"
+pip install "git+https://github.com/ndg8743/HPSA-Finder.git@v1.1.0"
 ```
 
 ## Contributing

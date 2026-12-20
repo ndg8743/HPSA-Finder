@@ -1,6 +1,6 @@
 # HPSA Finder
 
-[![CI](https://github.com/ndg8743/hpsa-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/ndg8743/hpsa-finder/actions/workflows/ci.yml)
+[![CI](https://github.com/ndg8743/HPSA-Finder/actions/workflows/ci.yml/badge.svg)](https://github.com/ndg8743/HPSA-Finder/actions/workflows/ci.yml)
 
 Find **Health Professional Shortage Areas (HPSAs)** by shortage score and rank them by distance from **any U.S. ZIP code, city, or coordinate**.
 
@@ -35,8 +35,8 @@ Wrote hpsa_ranked.xlsx, hpsa_ranked.csv, hpsa_ranked_clinic_sites.csv, summary.m
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/ndg8743/hpsa-finder.git
-cd hpsa-finder
+git clone https://github.com/ndg8743/HPSA-Finder.git
+cd HPSA-Finder
 python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install .
 ```
