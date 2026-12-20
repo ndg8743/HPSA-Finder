@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.DS_Store
+
+# Run outputs and personal settings stay local
+hpsa-output/
+reports/
+/hpsa-finder.toml
+/.hpsa-finder.toml
+/openings.csv
+/employer_profiles.json
+# Raw HRSA downloads
+BCD_HPSA_FCT_DET_*.csv
+Health_Center_Service_Delivery_and_LookAlike_Sites.csv

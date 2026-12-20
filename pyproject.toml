@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hpsa-finder"
+dynamic = ["version"]
+description = "Find and rank HRSA Health Professional Shortage Areas (HPSAs) by score and distance from any U.S. location"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["HPSA", "HRSA", "NHSC", "shortage area", "loan repayment", "health center"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Healthcare Industry",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "zipcodes>=1.2",
+    "reportlab>=4.0",
+    "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "build>=1.2"]
+
+[project.scripts]
+hpsa-finder = "hpsa_finder.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "hpsa_finder.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m \"not network\""
+markers = ["network: needs data.hrsa.gov (deselected by default; run with -m network)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
