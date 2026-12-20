@@ -1,0 +1,6 @@
+BHCMIS Organization Identification Number,Site Name,Site Address,Site City,Site State Abbreviation,Site Postal Code,Site Telephone Number,Site Web Address,Operating Hours per Week,Health Center Service Delivery Site Location Setting Description,Site Status Description,Health Center Location Type Description,Health Center Name,Geocoding Artifact Address Primary X Coordinate,Geocoding Artifact Address Primary Y Coordinate
+050001,Example Main Clinic,1 Example St,Chicago,IL,60601,555-0100,www.example.org,40,Freestanding,Active,Permanent,EXAMPLE COMMUNITY HEALTH & WELLNESS,-87.6298,41.8781
+050001,Example Evanston Clinic,5 Sample Ave,Evanston,IL,60201,555-0101,www.example.org,40,Freestanding,Active,Permanent,EXAMPLE COMMUNITY HEALTH & WELLNESS,-87.6877,42.0451
+050001,Example High School SBHC,6 School Rd,Evanston,IL,60201,555-0102,www.example.org,20,Co-located with School,Active,Permanent,EXAMPLE COMMUNITY HEALTH & WELLNESS,,
+050001,Example Closed Clinic,7 Old Rd,Chicago,IL,60601,555-0103,www.example.org,0,Freestanding,Inactive,Permanent,EXAMPLE COMMUNITY HEALTH & WELLNESS,-87.63,41.88
+059999,Other Org Clinic,8 Other St,Chicago,IL,60601,555-0104,www.example.com,40,Freestanding,Active,Permanent,OTHER ORG,-87.63,41.88

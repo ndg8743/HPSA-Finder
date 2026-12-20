@@ -1,0 +1,25 @@
+# Copy to ./hpsa-finder.toml and edit. Every key is optional; command-line flags override this file.
+
+origin = "60601"                 # 5-digit ZIP, "lat,lon" or "City, ST"
+discipline = "primary-care"      # primary-care, dental or mental-health
+min_score = 21                   # NHSC's top loan repayment tier starts at 21
+preferred_miles = 50             # results within this distance are flagged
+# max_miles = 300                # drop anything farther than this
+# states = ["IL", "WI", "IN"]    # limit to these states
+# designation_types = ["Health Center", "Rural Health Clinic"]
+rural_only = false
+include_proposed_withdrawal = false
+# profession = "family medicine physician"   # used in job-search links
+# credential = "DO"              # the report rewards openings that say this is accepted
+report_max_miles = 100           # clinic sites farther than this stay out of the PDF
+cache_days = 7                   # re-download HRSA files after this many days
+
+[weights]                        # points out of 100 in the PDF ranking
+hpsa = 30
+distance = 25
+rating = 15
+opening = 25
+setting = 5
+red_flag_penalty = 3
+red_flag_max = 9
+distance_zero_at = 100

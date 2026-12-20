@@ -1,0 +1,9 @@
+HPSA Name,HPSA ID,Designation Type,HPSA Discipline Class,HPSA Score,HPSA Status,Longitude,Latitude,BHCMIS Organization Identification Number,Common County Name,Common State Abbreviation,HPSA Address,HPSA City,HPSA Postal Code,HPSA Component Name,Rural Status,HPSA Designation Last Update Date
+EXAMPLE COMMUNITY HEALTH &amp; WELLNESS,1000000001,Federally Qualified Health Center,Primary Care,22,Designated,-87.6298,41.8781,050001,"Cook County, IL",IL,1 Example St,Chicago,60601,Example Community Health,Non-Rural,01/01/2026
+Sample County Low Income,1000000002,HPSA Population,Primary Care,21,Designated,,,,"Sangamon County, IL",IL,,,,Tract 1,Rural,01/01/2026
+Sample County Low Income,1000000002,HPSA Population,Primary Care,21,Designated,,,,"Sangamon County, IL",IL,,,,Tract 2,Rural,01/01/2026
+Low Score Area,1000000003,HPSA Geographic,Primary Care,12,Designated,,,,"Cook County, IL",IL,,,,Cook,Non-Rural,01/01/2026
+Withdrawn Clinic,1000000004,Rural Health Clinic,Primary Care,24,Withdrawn,-90.0,35.0,,"Shelby County, TN",TN,2 Main St,Memphis,38103,Withdrawn Clinic,Non-Rural,01/01/2026
+Proposed Clinic,1000000005,Rural Health Clinic,Primary Care,23,Proposed For Withdrawal,-86.78,36.16,,"Davidson County, TN",TN,3 Main St,Nashville,37201,Proposed Clinic,Non-Rural,01/01/2026
+ZIP Only Clinic,1000000006,Rural Health Clinic,Primary Care,25,Designated,,,,"Milwaukee County, WI",WI,4 Main St,Milwaukee,53202,ZIP Only Clinic,Non-Rural,01/01/2026
+Dental Example,2000000001,HPSA Geographic,Dental Health,25,Designated,-87.63,41.88,,"Cook County, IL",IL,,Chicago,60601,Cook,Non-Rural,01/01/2026

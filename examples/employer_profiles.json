@@ -1,0 +1,21 @@
+{
+  "_about": "Keys are matched, case-insensitively, against employer and health center names. Every field is optional.",
+  "Example Community Health": {
+    "type": "FQHC",
+    "rating": 3.9,
+    "rating_source": "Example review site, 120 reviews (2026-01)",
+    "pros": ["Federally qualified health center", "Loan repayment eligible site type"],
+    "cons": ["High patient volume reported in reviews"],
+    "red_flags": [],
+    "sources": ["https://www.example.org/about"]
+  },
+  "Sample Medical Group": {
+    "type": "Private group",
+    "rating": 3.2,
+    "rating_source": "Example review site, 45 reviews (2026-01)",
+    "pros": ["Established multi-specialty group"],
+    "cons": ["Mixed reviews on scheduling"],
+    "red_flags": ["Layoff notice filed in 2025 (example)"],
+    "sources": []
+  }
+}
